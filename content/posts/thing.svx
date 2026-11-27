@@ -1,0 +1,21 @@
+---
+title: "111Testing SVX"
+date: 2026-11-27
+draft: false
+description: ""
+tags: []
+author: "Andrew"
+---
+
+import Counter from '#lib/components/Counter.svelte'
+
+Some text
+
+:::steps
+## Thing
+one
+## Two
+derp
+:::
+
+<Counter />
