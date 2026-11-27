@@ -1,3 +1,4 @@
+import path from 'node:path';
 import { svelteDevtools } from '@sveltejs/vite-devtools-svelte';
 // import { page_data } from '@mdsvex/plugin-page-data';
 // import { external_links } from '@mdsvex/plugin-external-links';
@@ -17,7 +18,7 @@ export default defineConfig({
 	resolve: {
 		alias: {
 			'content-collections': './.content-collections/generated',
-			"$blog": "./content/posts"
+			'$blog': path.resolve(import.meta.dirname, './content/posts')
 		}
 	},
 	plugins: [

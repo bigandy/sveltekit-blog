@@ -5,10 +5,13 @@
 </script>
 
 {#each data.posts as post}
-	<a href="/blog/{post.id}">
+	<a href="/blog/{post._meta.path}">
 		<article>
 			<h2>{post.title}</h2>
-			<p>{post.summary}</p>
+			<time datetime={post.date}>{post.date}</time>
+			{#if post.description}
+				<p>{post.description}</p>
+			{/if}
 		</article>
 	</a>
 {/each}

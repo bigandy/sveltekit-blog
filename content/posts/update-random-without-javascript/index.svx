@@ -7,10 +7,10 @@ description: ""
 ---
 
 import "./style.css";
-import Example1 from './Example1.astro';
-import Example2 from './Example2.astro';
-import Example3 from './Example3.astro';
-import Example4 from './Example4.astro';
+import Example1 from './Example1.svelte';
+import Example2 from './Example2.svelte';
+import Example3 from './Example3.svelte';
+<!-- import Example4 from './Example4.svelte'; -->
 
 ## random() CSS
 

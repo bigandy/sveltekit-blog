@@ -12,7 +12,6 @@ function getValues<T extends Record<string, any>>(obj: T) {
 }
 
 const postDate = z.coerce.date().transform((postDate: Date) => {
-	console.log({postDate})
 	const date = Temporal.Instant.from(postDate.toISOString())
 		.toZonedDateTimeISO("Europe/Paris")
 		.toPlainDate()
@@ -38,14 +37,13 @@ const postSchema = {
 const posts = defineCollection({
   name: 'posts',
   directory: 'content/posts',
-  include: ['*.md', '*.svx', '*.mdx'],
+  include: "**/*.{md,svx}",
   schema: z.object(postSchema),
   transform: async (document, context) => {
-    const html = await compileMarkdown(context, document)
+    const html = await compileMarkdown(context, document);
 
     return {
       ...document,
-      id: document._meta.path,
       html
     }
   }

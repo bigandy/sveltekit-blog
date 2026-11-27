@@ -1,0 +1,54 @@
+<div id="ex2" class="divs">
+	<div></div>
+	<div></div>
+	<div></div>
+	<div></div>
+	<div></div>
+	<div></div>
+	<div></div>
+	<div></div>
+	<div></div>
+	<div></div>
+	<div></div>
+	<div></div>
+	<div></div>
+	<div></div>
+	<div></div>
+	<div></div>
+	<div></div>
+	<div></div>
+	<div></div>
+	<div></div>
+	<div></div>
+	<div></div>
+	<div></div>
+	<div></div>
+	<div></div>
+	<div></div>
+	<div></div>
+	<div></div>
+	<div></div>
+
+	<button id="random2">Update random.</button>
+</div>
+<!--
+<script>
+    const button = document.getElementById("random2");
+    const wrapper = document.getElementById("ex2");
+    let count = 0;
+
+    button.addEventListener("click", () => {
+        wrapper.style.setProperty("--key", `--cache-${count}`);
+        count++;
+    });
+</script> -->
+
+<style>
+	div {
+		div {
+			background: hsl(
+				random(element-scoped var(--key, --initial-cache-name), 1deg, 360deg, 1deg) 100% 50%
+			);
+		}
+	}
+</style>
