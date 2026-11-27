@@ -24,7 +24,6 @@ const postSchema = {
 	title: z.string(),
 	description: z.string().optional(),
 	author: z.string().optional(),
-	// date: z.coerce.date(),
 	date: postDate,
 	draft: z.boolean().default(false),
 	tags: z.array(z.string().optional()).optional(),
