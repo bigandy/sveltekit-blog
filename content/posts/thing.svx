@@ -1,5 +1,5 @@
 ---
-title: "111Testing SVX"
+title: "Testing SVX"
 date: 2026-11-27
 draft: false
 description: ""
@@ -11,8 +11,15 @@ import Counter from '#lib/components/Counter.svelte'
 
 Some text
 
-:::steps
+:::steps(color="green")
 ## Thing
+one
+## Two
+derp
+:::
+
+:::steps
+## Regular Steps
 one
 ## Two
 derp
