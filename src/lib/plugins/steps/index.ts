@@ -1,11 +1,11 @@
 // @mdsvex/plugin-steps, copied from the mdsvex repo (plugins/steps/src/index.ts) to run
 // here before it is published, so the plugin API slide renders through the plugin it shows.
 // Its components are the deck's own (./directives.ts), styled at stage size in app.css
-import type { Bundle } from 'mdsvex/compile';
+import type { Bundle } from "mdsvex/compile";
 
 /** a heading depth written as a directive arg, undefined for anything else */
 function level_of(arg: unknown): number | undefined {
-	if (typeof arg !== 'string' || !/^[1-6]$/.test(arg)) return undefined;
+	if (typeof arg !== "string" || !/^[1-6]$/.test(arg)) return undefined;
 	return Number(arg);
 }
 
@@ -16,25 +16,29 @@ function level_of(arg: unknown): number | undefined {
  */
 export function steps(): Bundle {
 	return {
-		name: 'steps',
-		module: '#lib/plugins/steps/directives.ts',
+		name: "steps",
+		module: "#lib/plugins/steps/directives.ts",
 		directives: {
 			steps: {
 				children: {
 					heading(node, ctx) {
 						const state = ctx.state;
 						if (state.level === undefined) {
-							state.level = level_of(ctx.directive.attrs.args?.level) ?? node.depth;
+							state.level =
+								level_of(ctx.directive.attrs.args?.level) ??
+								node.depth;
 						}
 						if (node.depth !== state.level) return;
 						state.step?.close();
-						state.step = node.wrap_from('directive_container', { name: 'step' });
-						node.wrap_from('directive_label').close();
-					}
-				}
+						state.step = node.wrap_from("directive_container", {
+							name: "step",
+						});
+						node.wrap_from("directive_label").close();
+					},
+				},
 			},
 			// no handlers, a step can also be written out as :::step[title]
-			step: {}
-		}
+			step: {},
+		},
 	};
 }

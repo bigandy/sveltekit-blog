@@ -1,6 +1,6 @@
-import { defineCollection, defineConfig } from '@content-collections/core'
-import { compileMarkdown } from '@content-collections/markdown'
-import { z } from 'zod'
+import { defineCollection, defineConfig } from "@content-collections/core";
+import { compileMarkdown } from "@content-collections/markdown";
+import { z } from "zod";
 
 const Template = {
 	FullPage: "full-page",
@@ -30,24 +30,24 @@ const postSchema = {
 	template: z.enum(getValues(Template)).optional(),
 	bskyPostId: z.string().optional(),
 	atUri: z.string().optional(),
-	content: z.string()
+	content: z.string(),
 };
 
 const posts = defineCollection({
-  name: 'posts',
-  directory: 'content/posts',
-  include: "**/*.{md,svx}",
-  schema: z.object(postSchema),
-  transform: async (document, context) => {
-    const html = await compileMarkdown(context, document);
+	name: "posts",
+	directory: "content/posts",
+	include: "**/*.{md,svx}",
+	schema: z.object(postSchema),
+	transform: async (document, context) => {
+		const html = await compileMarkdown(context, document);
 
-    return {
-      ...document,
-      html
-    }
-  }
-})
+		return {
+			...document,
+			html,
+		};
+	},
+});
 
 export default defineConfig({
-  content: [posts]
-})
+	content: [posts],
+});

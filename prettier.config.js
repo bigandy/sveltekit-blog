@@ -2,10 +2,10 @@
 const config = {
 	useTabs: true,
 	singleQuote: true,
-	trailingComma: 'none',
+	trailingComma: "none",
 	printWidth: 100,
-	plugins: ['prettier-plugin-svelte', '@mdsvex/prettier-plugin'],
-	overrides: [{ files: '*.svelte', options: { parser: 'svelte' } }]
+	plugins: ["prettier-plugin-svelte", "@mdsvex/prettier-plugin"],
+	overrides: [{ files: "*.svelte", options: { parser: "svelte" } }],
 };
 
 export default config;

@@ -10,7 +10,7 @@
 <style>
 	ol {
 		padding: 0;
-		list-style: ' ';
+		list-style: " ";
 		display: grid;
 		gap: 1rem;
 	}
