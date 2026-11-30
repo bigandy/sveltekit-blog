@@ -31,6 +31,7 @@
 
 	<button id="random2">Update random.</button>
 </div>
+
 <!--
 <script>
     const button = document.getElementById("random2");
@@ -47,7 +48,13 @@
 	div {
 		div {
 			background: hsl(
-				random(element-scoped var(--key, --initial-cache-name), 1deg, 360deg, 1deg) 100% 50%
+				random(
+						element-scoped var(--key, --initial-cache-name),
+						1deg,
+						360deg,
+						1deg
+					)
+					100% 50%
 			);
 		}
 	}

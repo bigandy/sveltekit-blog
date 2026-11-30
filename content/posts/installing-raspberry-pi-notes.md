@@ -92,15 +92,15 @@ atUri: "at://did:plc:v2g2eg4yqzdvaszx573z6hwi/site.standard.document/3mrunps3vsm
 const five = require("johnny-five");
 const Raspi = require("raspi-io").RaspiIO;
 const board = new five.Board({
-    io: new Raspi(),
+	io: new Raspi(),
 });
 
 board.on("ready", function () {
-    const button1 = new five.Button("P1-7");
+	const button1 = new five.Button("P1-7");
 
-    button1.on("press", async () => {
-        console.log("button1 pressed");
-    });
+	button1.on("press", async () => {
+		console.log("button1 pressed");
+	});
 });
 ```
 

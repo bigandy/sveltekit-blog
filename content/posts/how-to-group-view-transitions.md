@@ -30,7 +30,7 @@ html::view-transtion-group(header-2),
 html::view-transtion-group(header-3),
 html::view-transtion-group(header-4),
 html::view-transtion-group(header-5) {
-    animation-duration: 333ms;
+	animation-duration: 333ms;
 }
 ```
 
@@ -60,7 +60,7 @@ With view-transition-class you can group these with CSS:
 
 ```css
 header {
-    view-transition-class: header-vt;
+	view-transition-class: header-vt;
 }
 ```
 
@@ -68,6 +68,6 @@ Then target with CSS:
 
 ```css
 html::view-transition-group(.header-vt) {
-    animation-duration: 333ms;
+	animation-duration: 333ms;
 }
 ```

@@ -54,42 +54,42 @@ or with the help of a custom @function:
 
 ```css
 @function --custom-range-test(--test <length>, --width <length>, --if, --else) {
-    result: if(
-        style(var(--test) >= var(--width)): var(--if) ; else: var(--else)
-    );
+	result: if(
+		style(var(--test) >= var(--width)): var(--if); else: var(--else)
+	);
 }
 
 /* and use */
 :root {
-    --mq-big: 1000px;
-    --cq-medium: 500px;
-    --cq-big: 750px;
+	--mq-big: 1000px;
+	--cq-medium: 500px;
+	--cq-big: 750px;
 }
 
 /* for a media query */
 body {
-    --mq-test: var(--mq-big);
-    background-color: --custom-range-test(100vw, var(--mq-test), green, red);
+	--mq-test: var(--mq-big);
+	background-color: --custom-range-test(100vw, var(--mq-test), green, red);
 }
 
 /* update media query for some reason */
 body.active {
-    --mq-test: 300px;
+	--mq-test: 300px;
 }
 
 /* for a container query */
 .component {
-    --cq-test: var(--cq-medium);
-    container-type: inline-size;
+	--cq-test: var(--cq-medium);
+	container-type: inline-size;
 
-    .inner {
-        font-size: --custom-range-test(100cqi, var(--cq-test), 2rem, 1rem);
-    }
+	.inner {
+		font-size: --custom-range-test(100cqi, var(--cq-test), 2rem, 1rem);
+	}
 }
 
 /* update the test if we've got a "featured" component */
 .component.featured {
-    --cq-test: var(--cq-big);
+	--cq-test: var(--cq-big);
 }
 ```
 
@@ -116,22 +116,22 @@ What would be really useful would be the ability to be able to use this custom r
 
 ```css
 @mixin --mq-grid-range(--range, @contents) {
-  display: grid;
-  gap: 1rem;
-  grid-template-columns: 1fr;
+	display: grid;
+	gap: 1rem;
+	grid-template-columns: 1fr;
 
-  @when(style(100vw > env(--range)) {
-    /* styles for when the query matches */
-    @contents;
-  }
+	@when (style(100vw > env(--range)) {
+		/* styles for when the query matches */
+		@contents;
+	}
 }
 
 .card {
-  @apply --mq-grid-range(500px) {
-     grid-template-columns: repeat(5, 1fr);
-     gap: 3em;
-     border: 3px solid orange;
-  }
+	@apply --mq-grid-range(500px) {
+		grid-template-columns: repeat(5, 1fr);
+		gap: 3em;
+		border: 3px solid orange;
+	}
 }
 ```
 
@@ -169,7 +169,7 @@ This is a work in progress but so far I have discovered you have to go about tes
 
 ```css
 @supports (background: if(media(width > 1px): red)) {
-    /* "supports if query" */
+	/* "supports if query" */
 }
 ```
 
@@ -177,7 +177,7 @@ This is a work in progress but so far I have discovered you have to go about tes
 
 ```css
 @style style(3>2) {
-    /* style range query supported*/
+	/* style range query supported*/
 }
 ```
 
@@ -185,10 +185,10 @@ so combining the two together you get
 
 ```css
 @supports (background: if(media(width > 1px): red)) {
-    /* "supports if query" */
-    @style style(3>2) {
-        /* Both if() and style range supported */
-    }
+	/* "supports if query" */
+	@style style(3>2) {
+		/* Both if() and style range supported */
+	}
 }
 ```
 
@@ -196,23 +196,23 @@ You could write this as a custom function:
 
 ```css
 @property --support {
-    syntax: "true | false";
-    inherits: true;
-    initial-value: false;
+	syntax: "true | false";
+	inherits: true;
+	initial-value: false;
 }
 
 @function --supports-style-range() {
-    result: if(style(3 > 2): true);
+	result: if(style(3 > 2): true);
 }
 
 :root {
-    --support: --supports-style-range();
+	--support: --supports-style-range();
 }
 
 @container style(--support: true) {
-    body {
-        /* 	use style range query	 */
-        background-color: if(style(100vw > 500px): deepPink; else: red);
-    }
+	body {
+		/* 	use style range query	 */
+		background-color: if(style(100vw > 500px): deepPink; else: red);
+	}
 }
 ```

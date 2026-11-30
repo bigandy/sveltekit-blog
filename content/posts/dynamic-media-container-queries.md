@@ -14,16 +14,16 @@ For example:
 
 ```css
 .box {
-    --query: 300px;
-    background: red
+	--query: 300px;
+	background: red
     @media (width > var(--query)) {
-        background: green;
-    }
+		background: green;
+	}
 }
 
 /* Update the value of the query at a later stage responding to some action */
 .box.active {
-    --query: 500px;
+	--query: 500px;
 }
 ```
 
@@ -35,19 +35,19 @@ For the last couple of years you've been able to write some custom @container st
 
 ```css
 :root {
-    --value: 1;
+	--value: 1;
 }
 
 @container style(--value: 1) {
-    body {
-        background: orange;
-    }
+	body {
+		background: orange;
+	}
 }
 
 @container style(--value: 2) {
-    body {
-        background: green;
-    }
+	body {
+		background: green;
+	}
 }
 ```
 
@@ -73,7 +73,7 @@ For example:
 
 ```css
 body {
-    background-color: if(media(width > 600px): green; else: red;);
+	background-color: if(media(width > 600px): green; else: red;);
 }
 ```
 
@@ -81,11 +81,11 @@ You are also able to use the variables defined on the element in style queries u
 
 ```css
 body {
-    --check: 3;
+	--check: 3;
 
-    background-color: if(
-        style(--check: 3): green; style(--check > 3): orange; else: red;
-    );
+	background-color: if(
+		style(--check: 3): green; style(--check > 3): orange; else: red;
+	);
 }
 ```
 
@@ -95,11 +95,11 @@ You're now able to write some custom CSS functions:
 
 ```css
 @function --double-it(--value) {
-    result: calc(var(--value) * 2);
+	result: calc(var(--value) * 2);
 }
 
 h2 {
-    font-size: --double-it(14px);
+	font-size: --double-it(14px);
 }
 ```
 
@@ -107,12 +107,12 @@ and if you combine with the if() it is possible to do some custom media or style
 
 ```css
 @function --custom-mq(--test, --if-true, --if-false) {
-    result: if(
-        style(100vw > var(--test)): var(--if-true) ; else: var(--if-false) ;
-    );
+	result: if(
+		style(100vw > var(--test)): var(--if-true); else: var(--if-false);
+	);
 }
 
 body {
-    background-color: --custom-mq(600px, green, red);
+	background-color: --custom-mq(600px, green, red);
 }
 ```

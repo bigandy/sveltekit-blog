@@ -17,9 +17,9 @@ Imagine a world where you have a calendar component and you want to change the U
 
 ```css
 @media (min-width: 600px) {
-    .title {
-        font-size: 3em;
-    }
+	.title {
+		font-size: 3em;
+	}
 }
 ```
 

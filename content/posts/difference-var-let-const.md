@@ -58,7 +58,7 @@ var name = "andrew";
 var age = 30;
 
 if (age < 50) {
-    var name = "andy";
+	var name = "andy";
 }
 console.log(name); // returns "andy" as age is less than 50.
 ```
@@ -70,7 +70,7 @@ let name = "andrew";
 var age = 30;
 
 if (age < 50) {
-    let name = "andy";
+	let name = "andy";
 }
 console.log(name); // returns "andrew" as name is a let defined variable and only applicable to that block. The other block, in this case the conditional block, has another block-scoped let name variable.
 ```
