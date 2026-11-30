@@ -35,7 +35,7 @@
 		"@vitejs/devtools-vite": "0.8.3",
 		"@vitejs/devtools-vitest": "0.8.3",
 		"globals": "17.14.0",
-		"mdsvex": "1.0.0",
+		"mdsvex": "1.1.0",
 		"oxfmt": "0.80.0",
 		"svelte": "5.59.2",
 		"svelte-check": "4.7.8",

@@ -1,6 +1,8 @@
 <script lang="ts">
 	import favicon from "#lib/assets/favicon.svg";
+	import GlobalNav from "#lib/components/GlobalNav.svelte";
 
+	import "#lib/style/global.css";
 	import type { LayoutProps } from "./$types";
 
 	let { children }: LayoutProps = $props();
@@ -8,11 +10,9 @@
 
 <svelte:head>
 	<link rel="icon" href={favicon} />
+	<title>Sveltekit Blog</title>
 </svelte:head>
 
-<nav>
-	<a href="/">Home</a>
-	<a href="/blog">Blog</a>
-</nav>
+<GlobalNav />
 
 {@render children()}

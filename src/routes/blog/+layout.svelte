@@ -8,8 +8,18 @@
 
 <svelte:head>
 	<link rel="icon" href={favicon} />
+	<title>Blog</title>
 </svelte:head>
 
-<h1>Blog</h1>
+<main>
+	<h1>Blog</h1>
 
-{@render children()}
+	{@render children()}
+</main>
+
+<style>
+	main {
+		max-inline-size: 700px;
+		margin-inline: auto;
+	}
+</style>
