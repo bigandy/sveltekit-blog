@@ -16,6 +16,7 @@ export default defineConfig({
 			$blog: path.resolve(import.meta.dirname, "./content/posts"),
 		},
 	},
+
 	plugins: [
 		svelteDevtools(),
 		mdsvex({

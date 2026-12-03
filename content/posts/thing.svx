@@ -8,6 +8,7 @@ author: "Andrew"
 ---
 
 import Counter from '#lib/components/Counter.svelte'
+import CounterWithSave from '#lib/components/CounterWithSave.svelte'
 
 Some text
 
@@ -25,4 +26,10 @@ one
 derp
 :::
 
+<h2> This is a Svelte Counter:</h2>
 <Counter />
+<h2>Counter that saves to localStorage</h2>
+<CounterWithSave />
+
+<p> And another...</p>
+<CounterWithSave />

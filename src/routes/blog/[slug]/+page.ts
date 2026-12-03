@@ -3,6 +3,8 @@ import { allPosts } from "content-collections";
 
 import type { PageLoad } from "./$types";
 
+// export const ssr = false;
+
 export const load: PageLoad = async ({ params }) => {
 	const post = allPosts.find((post) => post._meta.path == params.slug);
 
