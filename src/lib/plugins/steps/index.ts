@@ -16,10 +16,10 @@ function level_of(arg: unknown): number | undefined {
  */
 export function steps(): Bundle {
 	return {
-		name: "steps",
+		name: "Steps",
 		module: "#lib/plugins/steps/directives.ts",
 		directives: {
-			steps: {
+			Steps: {
 				children: {
 					heading(node, ctx) {
 						const state = ctx.state;
@@ -31,14 +31,14 @@ export function steps(): Bundle {
 						if (node.depth !== state.level) return;
 						state.step?.close();
 						state.step = node.wrap_from("directive_container", {
-							name: "step",
+							name: "Step",
 						});
 						node.wrap_from("directive_label").close();
 					},
 				},
 			},
-			// no handlers, a step can also be written out as :::step[title]
-			step: {},
+			// no handlers, a step can also be written out as :::Step[title]
+			Step: {},
 		},
 	};
 }

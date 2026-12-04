@@ -12,14 +12,14 @@ import CounterWithSave from '#lib/components/CounterWithSave.svelte'
 
 Some text
 
-:::steps(color="green")
+:::Steps(color="green")
 ## Thing
 one
 ## Two
 derp
 :::
 
-:::steps
+:::Steps
 ## Regular Steps
 one
 ## Two

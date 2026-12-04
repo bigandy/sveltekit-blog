@@ -1,0 +1,20 @@
+---
+title: "videos in Autumn 2026"
+date: 2026-11-19
+draft: false
+tags: ["youtube"]
+description: ""
+---
+
+An updated list of some of the videos I have been watching / listening over the last months.
+
+:::Videos(columns=2)
+    ::Video(id="M_0jxt-WwHc", title="Richie Hawtin | Boiler Room: Buenos Aires")
+    ::Video(id="IVohvU3WApo", title="Dave Clarke Boiler Room Amsterdam x ADE DJ Set")
+    ::Video(id="fvyvbhr6IGs", title="Diana Caldararu - Spend The Night (Live Session)")
+    ::Video(id="eGLvgOu8lCw", title="100% of Black Friday Deals Are Fake (Here’s the Proof)")
+    ::Video(id="_3EuiU1qdpE", title="Hania Rani - Full Performance (Live on KEXP)")
+    ::Video(id="O3jcjKP2ltU", title="Jimmy Chamberlin: The Drummer Behind The Smashing Pumpkins' Iconic Sound")
+:::
+
+I am using the `lite-youtube-embed` web component for the youtube embeds to make the experience faster and load a lot less resources. https://github.com/paulirish/lite-youtube-embed

@@ -3,3 +3,11 @@
 html {
     scrollbar-gutter: stable;
 }
+
+/* :where(button, h1, h2, h3) {
+    text-box: trim-both cap alphabetic;
+}
+
+:where(h1, h2, h3) {
+    margin: 0;
+} */

@@ -1,0 +1,25 @@
+---
+title: "videos in spring 2026"
+date: 2026-05-13
+draft: false
+tags: ["youtube"]
+description: ""
+atUri: "at://did:plc:v2g2eg4yqzdvaszx573z6hwi/site.standard.document/3mrunpy7bn72k"
+---
+
+I keep returning to the same music videos on Youtube because they are so good. So I am putting them here so can find them easily!
+
+I am also adding a number of other useful or interesting videos that I've watched over the last months.
+
+:::Videos(columns="2")
+    ::Video(id="mLa0-sQg1YM", title="Deftones - Minerva")
+    ::Video(id="Bj8425Ma6F8", title="Laurent Garnier | Boiler Room x Dekmantel Festival: Amsterdam")
+    ::Video(id="cI-WKouWue0", title="The Front Lines of Cutthroat Contemporary Graphic Design with Aaron Draplin")
+    ::Video(id="jnsuwGElcig", title="Stop Wasting Your Time On YouTube")
+    ::Video(id="4q8wZ15ALz4", title="Andy Anderson: The Shape of Paris")
+    ::Video(id="5Y7ZZsOS4O4", title="Oldelaf et Monsieur D - Le Café (Clip Officiel)")
+    ::Video(id="g7Wvq8PN-84", title="Take a look inside Richie Hawtin's DJ setup | One of a Kind | Native Instruments")
+    ::Video(id="EQyBRFmjHLY", title="Acid electro & breakbeat set inside a Yarn factory | Feat. Aayna | Warehouse mix")
+:::
+
+I am using the `lite-youtube-embed` web component for the youtube embeds to make the experience faster and load a lot less resources. https://github.com/paulirish/lite-youtube-embed

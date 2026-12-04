@@ -1,0 +1,74 @@
+---
+title: "Investigating Directives"
+date: 2026-12-03
+draft: false
+description: ""
+tags: []
+author: "Andrew"
+---
+
+Here is a list of directives that I have currently built:
+
+::Header[Steps]
+```text
+:::Steps
+## Step 1
+some text that describes the first step
+## step 2
+some text for step 2.
+:::
+```
+:::Steps
+## Step 1
+some text that describes the first step
+## step 2
+some text for step 2.
+:::
+
+::Header[Videos]
+```text
+:::Videos(columns=2)
+    ::Video(id="M_0jxt-WwHc", title="Richie Hawtin | Boiler Room: Buenos Aires")
+    ::Video(id="IVohvU3WApo", title="Dave Clarke Boiler Room Amsterdam x ADE DJ Set")
+:::
+```
+:::Videos(columns=2)
+    ::Video(id="M_0jxt-WwHc", title="Richie Hawtin | Boiler Room: Buenos Aires")
+    ::Video(id="IVohvU3WApo", title="Dave Clarke Boiler Room Amsterdam x ADE DJ Set")
+:::
+
+::Header[Days to]
+
+Can be either an inline or block directive
+```html
+// Block-level
+::DaysTo(date="2026-12-25")
+
+// Inline-level
+<p>I want to know how long until 18 December 2026 :DaysTo[](date="2026-12-18")</p>
+```
+::DaysTo(date="2026-12-25")
+<p>I want to know how long until 18 December 2026 :DaysTo[](date="2026-12-18")</p>
+
+::Header[Background Header]
+
+```text
+::Header[Background Header]
+```
+
+<style>
+:root {
+    --header-color: hsl(random(property-scoped, 0deg, 360deg) 100% 50%);
+}
+
+code {
+    border: 1px solid;
+    border-radius: 4px;
+    padding: 1rem;
+    display: block;
+    background: black;
+    color: white;
+    font-family: monospace;
+
+}
+</style>
